@@ -23,3 +23,7 @@ _This roadmap is subject to change._
 - [ ] Choose a simple frontend look
 - [ ] Create the **/landing** using nextjs and typescript
 - [ ] Write the copy
+
+### Launch the registry
+
+- [ ] Have an initial form to upload plugins at **/registry**
