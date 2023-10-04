@@ -21,5 +21,5 @@ _This roadmap is subject to change._
 ### Launch the landing page
 
 - [ ] Choose a simple frontend look
-- [ ] Create the /landing using nextjs and typescript
+- [ ] Create the **/landing** using nextjs and typescript
 - [ ] Write the copy
