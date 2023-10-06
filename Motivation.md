@@ -67,3 +67,7 @@
 
 ## There is no central registry for quick implementation of existing tools
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/70cd1214-85bd-4fc5-ad23-fdd322571c0d)
+
+# There are many site builders in the market
+## But they are not open source nor are focused on 3rd party integrations
+![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/041946a3-cd18-4792-8558-1f30ca2fe50c)
