@@ -8,10 +8,11 @@
 # People dislike PHP but are still using Wordpress
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/24e345bc-c796-45d7-8416-4b87a0847ecb">
 
-# But interest for Wordpress has been giving way to React
-<img width="576" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/efe0b853-8183-457d-8c7d-796a8edfe173">
-<img width="1161" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/f576c8c1-2e83-448c-b205-f9da23884e10">
+# But interest for Wordpress is declining
+<img width="178" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/9dc46bf8-ed91-4c22-9916-9e6deb842eb6">
+<img width="1126" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/7ac78960-824b-4d31-9317-be3d8f452676">
 
+# And interest for React is rising
 <img width="210" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/8e67f943-3660-43ee-a5bd-8c6bbcd26f01">
 <img width="1126" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/46477ff6-ac42-4663-bcf8-9d7fbd506b14">
 
