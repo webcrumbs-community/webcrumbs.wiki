@@ -14,3 +14,8 @@
 
 <img width="576" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/41bdb0e3-95b2-40a4-a555-2cb62bac7be1">
 <img width="1159" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/140fb9d7-5fb4-4084-9ec3-3a34a4e91fb8">
+
+# The breakout of React is global
+<img width="548" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/3a801fe4-d303-4b1b-8bcb-3e3a9ee459a6">
+<img width="490" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/a3131c5a-baf8-48e1-83fd-f636538f77b7">
+
