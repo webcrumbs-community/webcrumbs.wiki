@@ -8,6 +8,6 @@
 # People dislike PHP but are still using Wordpress
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/24e345bc-c796-45d7-8416-4b87a0847ecb">
 
-# But interest for Wordpress have been giving way to React
+# But interest for Wordpress has been giving way to React
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/263e132c-35ad-4562-8b4a-0190876f77c3)
 
