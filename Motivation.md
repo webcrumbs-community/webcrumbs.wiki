@@ -72,4 +72,5 @@
 ## Open Source
 ## Central registry for quick integration of existing tools
 ## Focused on 3rd party plugins
+## And on building a community
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/70cd1214-85bd-4fc5-ad23-fdd322571c0d)
