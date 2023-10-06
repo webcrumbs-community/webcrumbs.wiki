@@ -8,8 +8,7 @@
 # WordPress is a popular tool for creating websites
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/10c29624-5f54-4495-b621-5aef46458de9)
 
-## It is so big that it created a WordPress Economy
-![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/bbac4410-a313-4878-988e-8adc870f4828)
+## It is so big that it's referred as the WordPress Economy
 <img width="1179" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/a2b97e4e-e8a7-49f2-9014-54f63f4bca12">
 
 ## Wordpress is based on PHP
