@@ -11,3 +11,6 @@
 # But interest for Wordpress has been giving way to React
 <img width="576" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/efe0b853-8183-457d-8c7d-796a8edfe173">
 <img width="1161" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/f576c8c1-2e83-448c-b205-f9da23884e10">
+
+<img width="576" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/41bdb0e3-95b2-40a4-a555-2cb62bac7be1">
+<img width="1159" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/140fb9d7-5fb4-4084-9ec3-3a34a4e91fb8">
