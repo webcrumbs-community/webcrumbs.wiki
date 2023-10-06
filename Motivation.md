@@ -5,7 +5,7 @@
 # Seems like a generational thing
 <img width="974" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/f699fb11-6de5-4502-8ed2-99a2c76721f2">
 
-# People dislike PHP it but are still using Wordpress out of the lack of a better alternative
+# People dislike PHP but are still using Wordpress
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/24e345bc-c796-45d7-8416-4b87a0847ecb">
 
 # But interest for Wordpress have been giving way to React
