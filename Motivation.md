@@ -1,3 +1,5 @@
+## Aversion to PHP is a real thing among developers 
+
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/e1a60fb0-28b5-4d2c-bf40-0d4ce32d7c5b">
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/bfaa8e5e-8262-48e5-9b2f-b3d72d660808">
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/0d5920d6-f074-4ed2-8d66-ac1879255455">
@@ -14,6 +16,13 @@
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/7b5f0b07-1644-4c20-a916-09c8b17de003">
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/71370f2f-fa5c-4ee1-b3f2-0640a1acfbc8">
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/5518818b-d1ca-4bf0-92bf-39cb60be2f5b">
+<img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/7ebaa9f7-943b-4c3c-afcc-5ca6e82af444">
+<img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/ae709c4d-ced3-49d0-b61d-fc82453ea41d">
+<img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/9d837123-39a0-4e5d-9fb5-547c3c9947ea">
+
+
+
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/6d9772c3-d9a9-4561-944f-421ffe1f2c0f">
 
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/acdefb53-ccdc-4891-ae75-238fe19036ad">
+<img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/24e345bc-c796-45d7-8416-4b87a0847ecb">
