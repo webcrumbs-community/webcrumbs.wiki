@@ -2,25 +2,35 @@
 
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/e1a60fb0-28b5-4d2c-bf40-0d4ce32d7c5b">
 
-# Seems like a generational thing
+## Seems like a generational thing
 <img width="974" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/f699fb11-6de5-4502-8ed2-99a2c76721f2">
 
-# People dislike PHP but are still using Wordpress
+# WordPress is a popular tool for creating websites
+![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/10c29624-5f54-4495-b621-5aef46458de9)
+
+## It is so big that it created a WordPress Economy
+![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/bbac4410-a313-4878-988e-8adc870f4828)
+<img width="1179" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/a2b97e4e-e8a7-49f2-9014-54f63f4bca12">
+
+## Wordpress is based on PHP
+![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/710db631-c86c-49a2-b080-1813f5c3cfa8)
+
+## People dislike PHP but are still using Wordpress
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/24e345bc-c796-45d7-8416-4b87a0847ecb">
 
-# But interest for Wordpress is declining
+## But interest for Wordpress is declining
 <img width="178" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/9dc46bf8-ed91-4c22-9916-9e6deb842eb6">
 <img width="1126" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/7ac78960-824b-4d31-9317-be3d8f452676">
 
-# And interest for React is rising
+# Interest for React is rising
 <img width="210" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/8e67f943-3660-43ee-a5bd-8c6bbcd26f01">
 <img width="1126" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/46477ff6-ac42-4663-bcf8-9d7fbd506b14">
 
-# The breakout of React is global
+## The breakout of React is global
 <img width="548" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/3a801fe4-d303-4b1b-8bcb-3e3a9ee459a6">
 <img width="490" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/a3131c5a-baf8-48e1-83fd-f636538f77b7">
 
-## Which is also why we reached so many stargazers in just 3 weeks
+### Which is also why we reached so many stargazers in just 3 weeks
 
 ![Brazil](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/br.png)
 ![Canada](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/ca.png)
