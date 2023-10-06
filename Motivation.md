@@ -20,7 +20,7 @@
 <img width="548" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/3a801fe4-d303-4b1b-8bcb-3e3a9ee459a6">
 <img width="490" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/a3131c5a-baf8-48e1-83fd-f636538f77b7">
 
-# Which is also why WebCrumbs reached so many places in just 3 weeks
+**Which is also why we reached so many stargazers in just 3 weeks**
 
 ![Brazil](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/br.png)
 ![Canada](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/ca.png)
