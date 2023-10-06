@@ -50,5 +50,5 @@
 # We are amidst the Generative AI revolution
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/698f9084-b4e4-4dd4-869f-5fc2f77a970c)
 
-# Building AI tools is becoming easier and numbers of tools are skyrocketing
+# Number of AI tools are skyrocketing
 <img width="760" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/f9ef7b41-ca25-49ac-bfed-73b610e50b73">
