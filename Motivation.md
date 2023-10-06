@@ -8,7 +8,7 @@
 # WordPress is a popular tool for creating websites
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/10c29624-5f54-4495-b621-5aef46458de9)
 
-## It is so big that it's referred as the WordPress Economy
+## It is so big that it's referred to as the WordPress Economy
 <img width="1179" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/a2b97e4e-e8a7-49f2-9014-54f63f4bca12">
 
 ## Wordpress is based on PHP
@@ -66,8 +66,10 @@
 <img width="205" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/1164cae2-2e8d-4409-b6f8-7d04043e3bc4">
 
 # There are many site builders in the market
-## But they are not open source nor are focused on 3rd party integrations
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/041946a3-cd18-4792-8558-1f30ca2fe50c)
 
-# There is no central registry for quick integration of existing tools
+# There is yet no
+## Open Source
+## Central registry for quick integration of existing tools
+## Focused on 3rd party plugins
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/70cd1214-85bd-4fc5-ad23-fdd322571c0d)
