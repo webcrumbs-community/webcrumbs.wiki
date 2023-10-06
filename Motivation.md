@@ -9,4 +9,5 @@
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/24e345bc-c796-45d7-8416-4b87a0847ecb">
 
 # But interest for Wordpress has been giving way to React
-<script type="text/javascript" src="https://ssl.gstatic.com/trends_nrtr/3461_RC01/embed_loader.js"></script> <script type="text/javascript"> trends.embed.renderExploreWidget("TIMESERIES", {"comparisonItem":[{"keyword":"Wordpress","geo":"","time":"2004-01-01 2023-10-06"}],"category":0,"property":""}, {"exploreQuery":"date=all&q=Wordpress&hl=en-GB","guestPath":"https://trends.google.com:443/trends/embed/"}); </script>
+<img width="576" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/efe0b853-8183-457d-8c7d-796a8edfe173">
+<img width="1161" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/f576c8c1-2e83-448c-b205-f9da23884e10">
