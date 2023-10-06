@@ -59,5 +59,11 @@
 # We are amidst the Generative AI revolution
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/698f9084-b4e4-4dd4-869f-5fc2f77a970c)
 
-# Number of AI tools are skyrocketing
+## Number of AI tools are skyrocketing
 <img width="760" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/f9ef7b41-ca25-49ac-bfed-73b610e50b73">
+
+## Each tool has its own documentation and installation method
+<img width="205" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/1164cae2-2e8d-4409-b6f8-7d04043e3bc4">
+
+## There is no central registry for quick implementation of existing tools
+![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/70cd1214-85bd-4fc5-ad23-fdd322571c0d)
