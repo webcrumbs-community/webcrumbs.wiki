@@ -22,6 +22,13 @@
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/6d9772c3-d9a9-4561-944f-421ffe1f2c0f">
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/acdefb53-ccdc-4891-ae75-238fe19036ad">
 
+# Seems like a generational thing
+<img width="974" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/f699fb11-6de5-4502-8ed2-99a2c76721f2">
+
 # People dislike PHP it but are still using Wordpress out of the lack of a better alternative
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/24e345bc-c796-45d7-8416-4b87a0847ecb">
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/7a7316a9-8fbd-49a8-9370-99b4300e620a">
+
+# But interest for Wordpress have been giving way to React
+![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/263e132c-35ad-4562-8b4a-0190876f77c3)
+
