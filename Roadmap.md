@@ -4,9 +4,9 @@ _This roadmap is subject to change._
 
 - [x] Invite friends to the repo
 - [x] Write about it in social media
-- [ ] Prepare project to Hacktoberfest 2023
+- [x] Prepare project to Hacktoberfest 2023
 - [ ] Test interest: 100 stars?
-- [ ] Test interest: 5 contributors?
+- [x] Test interest: 5 contributors?
 
 ### Launch the initial code
 
