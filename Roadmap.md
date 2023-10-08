@@ -11,9 +11,9 @@ _This roadmap is subject to change._
 ### Launch the initial code
 
 - [x] Have a first initial admin panel UI at **/admin** using nextjs and typescript
-- [ ] Implement authentication for the admin panel at **/admin** using next auth
+- [ ] Implement authentication for the admin panel at **/admin** using next auth - [#40](https://github.com/webcrumbs-community/webcrumbs/issues/40)
 - [x] Have a first simple website at **/demo** using react
-- [ ] Generate a bundle of the admin panel at **/src** with webpack and add to the website at **/demo** with <script>
+- [ ] Generate a bundle of the admin panel at **/src** with webpack and add to the website at **/demo** with <script> - [#51](https://github.com/webcrumbs-community/webcrumbs/issues/51)
 - [ ] Have a first basic plugin at **/plugins** using webpack
 - [ ] Add a plugins page to the admin panel at **/admin**, listing all plugins from **/plugins**
 - [ ] Add the first plugin to the **/demo** using the admin panel
