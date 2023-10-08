@@ -12,7 +12,7 @@ _This roadmap is subject to change._
 
 - [x] Have a first initial admin panel UI at **/admin** using nextjs and typescript
 - [ ] Implement authentication for the admin panel at **/admin** using next auth
-- [ ] Have a first simple website at **/demo** using react
+- [x] Have a first simple website at **/demo** using react
 - [ ] Generate a bundle of the admin panel at **/src** with webpack and add to the website at **/demo** with <script>
 - [ ] Have a first basic plugin at **/plugins** using webpack
 - [ ] Add a plugins page to the admin panel at **/admin**, listing all plugins from **/plugins**
