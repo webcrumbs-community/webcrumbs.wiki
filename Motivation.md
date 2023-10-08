@@ -1,4 +1,4 @@
-# Aversion to PHP is a real thing among developers 
+# Aversion to PHP is a real thing among the new generation of developers 
 
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/e1a60fb0-28b5-4d2c-bf40-0d4ce32d7c5b">
 
