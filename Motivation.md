@@ -83,10 +83,16 @@
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/041946a3-cd18-4792-8558-1f30ca2fe50c)
 
 # There is yet no
-![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/70cd1214-85bd-4fc5-ad23-fdd322571c0d)
 
 * Open Source
 * Central registry 
 * For quick integration of existing tools
 * Focused on 3rd party plugins
 * And on building a community
+
+![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/70cd1214-85bd-4fc5-ad23-fdd322571c0d)
+
+# Enters WebCrumbs
+
+![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/94f3e36d-5cff-4012-8cf4-7d9d49394ece)
+
