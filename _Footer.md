@@ -1,1 +1,1 @@
-WebCrumbs is Wordpress for React
+WebCrumbs is Wordpress for React. And we need your support! Make sure to ⭐️ the repository and spread the word.
