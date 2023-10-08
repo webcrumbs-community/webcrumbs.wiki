@@ -27,3 +27,4 @@ _This roadmap is subject to change._
 ### Launch the registry
 
 - [ ] Have an initial form to upload plugins at **/registry**
+- [ ] Monitor the health of plugins
