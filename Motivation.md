@@ -1,4 +1,4 @@
-# Aversion to PHP is a real thing among the new generation of developers 
+# Aversion to PHP is a real thing among young developers
 
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/e1a60fb0-28b5-4d2c-bf40-0d4ce32d7c5b">
 
@@ -8,7 +8,7 @@
 # WordPress is a popular tool for creating websites
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/10c29624-5f54-4495-b621-5aef46458de9)
 
-## It is so big that it's referred to as the WordPress Economy
+## It's so big that it's referred to as the WordPress Economy
 <img width="1179" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/a2b97e4e-e8a7-49f2-9014-54f63f4bca12">
 
 ## Wordpress is based on PHP
@@ -16,6 +16,7 @@
 
 ## People dislike PHP but are still using Wordpress
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/24e345bc-c796-45d7-8416-4b87a0847ecb">
+<img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/bf99ea6c-6ecb-42e4-bbb3-36edf06c84eb">
 
 ## But interest for Wordpress is declining
 <img width="178" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/9dc46bf8-ed91-4c22-9916-9e6deb842eb6">
