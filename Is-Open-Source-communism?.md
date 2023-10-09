@@ -7,4 +7,4 @@
 
 ## By the way, our hope is that all devs can build amazing free and premium plugins over WebCrumbs and, yes, profit from their work if they want so (while the platform will remain forever free)
 
-![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/93b75eb1-1c53-48d0-812c-3f4fc447f226)
+![image](https://media.tenor.com/CU36IOzSHQYAAAAC/payday-stonks.gif)
