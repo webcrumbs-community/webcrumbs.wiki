@@ -2,7 +2,7 @@
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/blob/main/src/img/meme.png)
 
-## Not quite. Extending React websites with plugins goes much beyond a CMS.
+## Yeah, but not quite. Extending React websites with plugins goes much beyond a CMS.
 
 <img width="967" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/b59a8697-93e7-4e42-a6a5-716ed8a946ab">
 <img width="459" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/98986531-c003-4615-b091-dd7c9ea09e4f">
