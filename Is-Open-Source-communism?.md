@@ -9,6 +9,6 @@
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/d338c8fa-a67e-4f49-bf0b-d8201e12de69)
 
-## And, yes, devs can profit from their plugins if they want so, or contribute them to the community. In any case, the platform will remain forever free.
+## And, yes, devs can profit from their plugins if they want so, or contribute them to the community. In any case, the platform will remain forever free, just like WordPress.
 
 ![image](https://media.tenor.com/CU36IOzSHQYAAAAC/payday-stonks.gif)
