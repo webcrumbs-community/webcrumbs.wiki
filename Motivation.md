@@ -10,7 +10,7 @@
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/710db631-c86c-49a2-b080-1813f5c3cfa8)
 
-# Aversion to PHP is a real thing among young developers
+## Aversion to PHP is a real thing among young developers
 
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/e1a60fb0-28b5-4d2c-bf40-0d4ce32d7c5b">
 <img width="653" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/b5a8c94d-ac17-4486-ad03-1a4ffd4cef8b">
@@ -29,7 +29,7 @@
 <img width="178" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/9dc46bf8-ed91-4c22-9916-9e6deb842eb6">
 <img width="1126" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/7ac78960-824b-4d31-9317-be3d8f452676">
 
-# Interest for React is rising
+## While interest for React is rising
 
 <img width="210" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/8e67f943-3660-43ee-a5bd-8c6bbcd26f01">
 <img width="1126" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/46477ff6-ac42-4663-bcf8-9d7fbd506b14">
@@ -39,34 +39,7 @@
 <img width="548" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/3a801fe4-d303-4b1b-8bcb-3e3a9ee459a6">
 <img width="490" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/a3131c5a-baf8-48e1-83fd-f636538f77b7">
 
-## Which is also why we reached so many stargazers in just 3 weeks
-
-![Brazil](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/br.png)
-![Canada](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/ca.png)
-![Chile](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/cl.png)
-![China](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/cn.png)
-![Croatia](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/hr.png)
-![Democratic Republic of the Congo](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/cd.png)
-![Egypt](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/eg.png)
-![France](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/fr.png)
-![Germany](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/de.png)
-![Hong Kong](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/hk.png)
-![India](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/in.png)
-![Indonesia](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/id.png)
-![Korea Republic](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/kr.png)
-![Mongolia](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/mn.png)
-![Netherlands](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/nl.png)
-![Nigeria](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/ng.png)
-![Poland](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/pl.png)
-![Philippines](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/ph.png)
-![Serbia](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/rs.png)
-![Sierra Leone](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/sl.png)
-![Sweden](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/se.png)
-![Turkey](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/tr.png)
-![United States](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/us.png)
-![Viet Nam](https://raw.githubusercontent.com/stevenrskelton/flag-icon/master/png/75/country-4x3/vn.png)
-
-# We are amidst the Generative AI revolution
+## We are amidst the Generative AI revolution
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/698f9084-b4e4-4dd4-869f-5fc2f77a970c)
 
@@ -78,11 +51,11 @@
 
 <img width="205" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/1164cae2-2e8d-4409-b6f8-7d04043e3bc4">
 
-# There are many site builders in the market
+## There are many site builders in the market
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/041946a3-cd18-4792-8558-1f30ca2fe50c)
 
-# There is yet no
+## There is yet no
 
 * Open Source
 * Central registry 
