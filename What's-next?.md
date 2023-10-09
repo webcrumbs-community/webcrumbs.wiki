@@ -17,6 +17,7 @@ _This roadmap is subject to change._
 - [x] Have a first basic plugin at **/plugins** using webpack - [#51](https://github.com/webcrumbs-community/webcrumbs/issues/52)
 - [ ] Add a plugins page to the admin panel at **/admin**, listing all plugins from **/plugins** - Blocked by [#51](https://github.com/webcrumbs-community/webcrumbs/issues/52)
 - [ ] Add the first plugin to the **/demo** using the admin panel - Blocked by [#51](https://github.com/webcrumbs-community/webcrumbs/issues/52)
+- [ ] Divide visibility of the first plug-in into two groups of visitors (A/B)
 
 ### Launch the landing page
 
