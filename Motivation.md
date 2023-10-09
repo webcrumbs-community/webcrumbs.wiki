@@ -63,7 +63,9 @@
 
 * Open Source
 * Central registry 
+* Based on React
 * For quick integration of existing tools
+* And development of new tools in a post-AI world
 * Focused on 3rd party plugins
 * And on building a community
 
