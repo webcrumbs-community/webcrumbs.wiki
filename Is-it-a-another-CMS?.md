@@ -2,12 +2,13 @@
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/blob/main/src/img/meme.png)
 
-### Yes, but not quite. 
-## Extending React websites with plugins goes much beyond a CMS.
+### Yes, but not quite. Extending React websites with plugins goes much beyond a CMS.
+
+## With plugins you can build e-commerce, forms, social media... What you can imagine, you can build.
 
 <img width="967" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/b59a8697-93e7-4e42-a6a5-716ed8a946ab">
-<img width="459" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/98986531-c003-4615-b091-dd7c9ea09e4f">
-<img width="464" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/119bb4d1-bf35-4c8d-a9fe-a4634fff50ee">
+<img width="463" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/f277f905-e63f-4b20-9c12-73b2a90996b7">
+<img width="463" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/0d94c174-a611-4379-9ca8-2d3237eb9d2a">
 <img width="464" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/d696fe0f-9d06-4c60-b565-c570948de661">
 <img width="464" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/c3e264b9-d531-4ae8-848c-35f87885784c">
 <img width="464" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/5a78600f-fd98-4860-9cf7-8489113845bf">
