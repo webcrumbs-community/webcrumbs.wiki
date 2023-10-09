@@ -39,6 +39,10 @@
 <img width="548" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/3a801fe4-d303-4b1b-8bcb-3e3a9ee459a6">
 <img width="490" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/a3131c5a-baf8-48e1-83fd-f636538f77b7">
 
+## There are many advantages of using React (with Nodejs) instead of PHP
+
+![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/a5a81b92-b02b-4f96-92fd-af6bee4e0bfd)
+
 ## We are amidst the Generative AI revolution
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/698f9084-b4e4-4dd4-869f-5fc2f77a970c)
