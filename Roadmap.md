@@ -1,1 +1,1 @@
-See [What's Next](https://github.com/webcrumbs-community/webcrumbs/wiki/What's Next)
+See [What's Next](https://github.com/webcrumbs-community/webcrumbs/wiki/What's-next%3F)
