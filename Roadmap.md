@@ -5,8 +5,8 @@ _This roadmap is subject to change._
 - [x] Invite friends to the repo
 - [x] Write about it in social media
 - [x] Prepare project to Hacktoberfest 2023
-- [x] Test interest: 100 stars? - achieved on October 8, 2023! 🥳
-- [x] Test interest: 5 contributors? - achieved on October 6, 2023! 🥳
+- [x] Test interest: 100 stars? - 🥳 achieved on October 8, 2023!
+- [x] Test interest: 5 contributors? - 💃 achieved on October 6, 2023! 
 
 ### Launch the initial code
 
