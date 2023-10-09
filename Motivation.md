@@ -43,7 +43,7 @@
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/a5a81b92-b02b-4f96-92fd-af6bee4e0bfd)
 
-## We are amidst the Generative AI revolution
+## Plus, we are amidst the Generative AI revolution
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/698f9084-b4e4-4dd4-869f-5fc2f77a970c)
 
@@ -51,7 +51,7 @@
 
 <img width="760" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/f9ef7b41-ca25-49ac-bfed-73b610e50b73">
 
-## Each tool has its own documentation and installation method
+## But each tool has its own documentation and installation method
 
 <img width="205" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/1164cae2-2e8d-4409-b6f8-7d04043e3bc4">
 
@@ -74,4 +74,3 @@
 # Enters WebCrumbs
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/94f3e36d-5cff-4012-8cf4-7d9d49394ece)
-
