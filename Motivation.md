@@ -1,12 +1,3 @@
-# Aversion to PHP is a real thing among young developers
-
-<img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/e1a60fb0-28b5-4d2c-bf40-0d4ce32d7c5b">
-<img width="653" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/b5a8c94d-ac17-4486-ad03-1a4ffd4cef8b">
-
-## Seems like a generational thing
-
-<img width="974" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/f699fb11-6de5-4502-8ed2-99a2c76721f2">
-
 # WordPress is a popular tool for creating websites
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/10c29624-5f54-4495-b621-5aef46458de9)
@@ -18,6 +9,15 @@
 ## Wordpress is based on PHP
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/710db631-c86c-49a2-b080-1813f5c3cfa8)
+
+# Aversion to PHP is a real thing among young developers
+
+<img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/e1a60fb0-28b5-4d2c-bf40-0d4ce32d7c5b">
+<img width="653" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/b5a8c94d-ac17-4486-ad03-1a4ffd4cef8b">
+
+## Seems like a generational thing
+
+<img width="974" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/f699fb11-6de5-4502-8ed2-99a2c76721f2">
 
 ## People dislike PHP but are still using Wordpress
 
