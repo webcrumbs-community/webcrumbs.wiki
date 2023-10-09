@@ -1,6 +1,6 @@
 ## So, you're creating a new CMS?
 
-![image](https://github.com/webcrumbs-community/webcrumbs/blob/src/img/meme.png)
+![image](https://github.com/webcrumbs-community/webcrumbs/blob/main/src/img/meme.png)
 
 ## Not quite. Extending React websites with plugins goes much beyond a CMS.
 
