@@ -59,7 +59,7 @@
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/041946a3-cd18-4792-8558-1f30ca2fe50c)
 
-## There is yet no
+## But there is yet no
 
 * Open Source
 * Central registry 
