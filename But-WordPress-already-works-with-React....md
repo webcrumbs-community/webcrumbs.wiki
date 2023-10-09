@@ -1,4 +1,4 @@
-## Not properly. WordPress integration with React websites works as a headless CMS. It means you can only write the blog content with it.
+## Not properly. WordPress integration with React websites works as a headless CMS. It means you can only change blog contents with it.
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/b2c3b0c6-0428-4d5b-bffe-48b369e816bc)
 
