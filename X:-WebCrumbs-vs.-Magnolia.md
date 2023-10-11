@@ -1,0 +1,7 @@
+Let's talk about Magnolia. Magnolia is an enterprise-level CMS that has been around for a while and has been adding decoupled architecture features to its platform. Built on Java, it aims to provide heavyweight functionality and can seamlessly integrate with other enterprise systems, making it a popular choice for large organizations with complex needs.
+
+WebCrumbs, on the other hand, is built on React and targets a broader audience. It aims to be a decoupled CMS that can cater to both developers and non-developers. WebCrumbs allows for plugin development in a variety of JavaScript frameworks, such as Angular, Vue, and Svelte, making it a versatile option. Unlike Magnolia, it doesn't tie you to a specific back-end technology, offering more freedom for developers in that regard.
+
+Magnolia's enterprise focus means it comes with a suite of features that can sometimes be overkill for smaller projects, whereas WebCrumbs aims to be a more nimble and adaptable system. If you're looking for a CMS that can handle high-level, complex enterprise integrations, Magnolia could be a good fit. However, if you're seeking a modern, flexible, React-based CMS that aims to combine the best aspects of both monolithic and headless systems, WebCrumbs might just be the game-changer you're after.
+
+🌟 [Star our GitHub repository](https://github.com/webcrumbs-community/webcrumbs) 🌟 to keep up with our mission to redefine what a CMS can be!
