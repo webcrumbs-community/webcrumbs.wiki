@@ -7,7 +7,7 @@ If you find it funny, here's a list of other interesting [theories](https://wiki
 
 > Open-source software can help protect against monopolies. For example, the rise of [GNU/Linux](https://en.wikipedia.org/wiki/Linux), an open-source computer operating system, helped prevent Microsoft from being considered a monopolist.[[9]](https://en.wikipedia.org/wiki/Open-source_economics#cite_note-brookings_mono-9) Microsoft considered Linux to be their main competitor during the 1990s.[[9]](https://en.wikipedia.org/wiki/Open-source_economics#cite_note-brookings_mono-9) Many computer makers offer Linux or Windows for their users, and a large percentage of mobile phone and tablet operating systems are Android, which is a Linux variant. Not only are monopolies affected, but several other businesses with strongholds are affected. Microsoft Office has open-source competitors such as [LibreOffice](https://en.wikipedia.org/wiki/LibreOffice). (Wikipedia, [Open-Source Economics](https://en.wikipedia.org/wiki/Open-source_economics))
 
-## Our hope is to enable a wonderful exchange between those who code and those who needs websites and make the life of all easier.
+## Our hope is to enable a wonderful exchange between those who code and those who need websites and make the life of all easier.
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/d338c8fa-a67e-4f49-bf0b-d8201e12de69)
 
