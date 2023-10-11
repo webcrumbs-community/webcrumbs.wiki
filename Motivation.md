@@ -2,6 +2,10 @@
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/10c29624-5f54-4495-b621-5aef46458de9)
 
+## It powers 40% of the web (not 40% of blogs, 40% of all websites)
+
+
+
 ## It's so big that it's referred to as the WordPress Economy
 
 <img width="1179" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/a2b97e4e-e8a7-49f2-9014-54f63f4bca12">
