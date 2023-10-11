@@ -11,6 +11,6 @@
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/d338c8fa-a67e-4f49-bf0b-d8201e12de69)
 
-## And, yes, the community can profit for their work build upon WebCrumbs (e.g. courses, premium plugins, services...) In any case, the platform will remain forever free, just like WordPress.
+## And, yes, the community can profit for their work build upon WebCrumbs (e.g. courses, premium plugins, services...) In any case, the community platform will remain forever free, just like WordPress.
 
 ![image](https://media.tenor.com/CU36IOzSHQYAAAAC/payday-stonks.gif)
