@@ -65,13 +65,13 @@
 
 ## But there is yet no...
 
-* **Open Source** 
+* **Open Source** not a commercial enterprise
 * **Not based on PHP** but in React and other JavaScript modern frameworks
 * **Not headless CSM** but a full frontend no-code admin panel
-* Focused on **3rd party plugins**
-* For **quick integration** of existing web tools (plugin as in plug and play)
-* And development of new tools in a **post-AI world**
-* And on **building a community**
+* Focused on **3rd party plugins** not proprietary technology
+* For **quick integration** of existing web tools (plugin as in plug and play) and not slow implementation through sprints and consultancies
+* And development of new tools in a **post-AI world** because now we can
+* And on **building a community** and allowing the community to profit from the platform
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/70cd1214-85bd-4fc5-ad23-fdd322571c0d)
 
