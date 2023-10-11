@@ -4,6 +4,7 @@ _This roadmap is subject to change._
 
 ### Bring awareness to the project
 
+- [x] Launch the repo - done on September 13, 2023
 - [x] Invite friends to the repo
 - [x] Write about it in social media
 - [x] Prepare project to Hacktoberfest 2023
