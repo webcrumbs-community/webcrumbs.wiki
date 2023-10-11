@@ -67,7 +67,7 @@
 
 * **Open Source** 
 * **Not based on PHP** but in React and other JavaScript modern frameworks
-* **Not headless CSM** but a full frontend administrator
+* **Not headless CSM** but a full frontend no-code admin panel
 * Focused on **3rd party plugins**
 * For **quick integration** of existing web tools (plugin as in plug and play)
 * And development of new tools in a **post-AI world**
