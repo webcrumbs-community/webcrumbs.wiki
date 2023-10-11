@@ -55,7 +55,7 @@
 
 <img width="205" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/1164cae2-2e8d-4409-b6f8-7d04043e3bc4">
 
-## There are many site builders in the market
+## Yes there are many commercial site builders in the market
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/041946a3-cd18-4792-8558-1f30ca2fe50c)
 
