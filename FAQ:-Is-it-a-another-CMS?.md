@@ -2,7 +2,7 @@
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/blob/main/src/img/meme.png)
 
-## Yes, but not quite... Extending React websites with plugins goes much beyond a CMS. With plugins you can build e-commerce, forms, social media... the options are endless.
+## Yes, but not quite... Extending React websites with plugins goes much beyond a CMS. With plugins you can build e-commerce, video streaming, saas, social media... the options are endless.
 
 <img width="967" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/b59a8697-93e7-4e42-a6a5-716ed8a946ab">
 <img width="463" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/f277f905-e63f-4b20-9c12-73b2a90996b7">
