@@ -43,7 +43,7 @@
 <img width="548" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/3a801fe4-d303-4b1b-8bcb-3e3a9ee459a6">
 <img width="490" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/a3131c5a-baf8-48e1-83fd-f636538f77b7">
 
-## There are many advantages of using React (with Nodejs) instead of PHP
+## There are many advantages in using React (with Nodejs) instead of PHP
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/a5a81b92-b02b-4f96-92fd-af6bee4e0bfd)
 
@@ -65,13 +65,13 @@
 
 ## But there is yet no...
 
-* Open Source
-* Central registry 
-* Based on React
-* For quick integration of existing tools (plugin = plug n play)
-* And development of new tools in a post-AI world
-* Focused on 3rd party plugins
-* And on building a community
+* **Open Source** 
+* **Not based on PHP** but in React and other JavaScript modern frameworks
+* **Not headless CSM** but a full frontend administrator
+* Focused on **3rd party plugins**
+* For **quick integration** of existing web tools (plugin as in plug and play)
+* And development of new tools in a **post-AI world**
+* And on **building a community**
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/70cd1214-85bd-4fc5-ad23-fdd322571c0d)
 
