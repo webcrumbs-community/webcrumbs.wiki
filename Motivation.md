@@ -4,7 +4,7 @@
 
 ## It powers 40% of the web (not only of blogs, but of all websites in the world)
 
-
+![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/e2b57e8e-a3b3-497c-a8d1-37e14b38a2ef)
 
 ## It's so big that it's referred to as the WordPress Economy
 
@@ -65,13 +65,13 @@
 
 ## But there is yet no...
 
-* **Open Source** not a commercial enterprise
-* **Not based on PHP** but in React and other JavaScript modern frameworks
-* **Not headless CSM** but a full frontend no-code admin panel
-* Focused on **3rd party plugins** not proprietary technology
-* For **quick integration** of existing web tools (plugin as in plug and play) and not slow implementation through sprints and consultancies
-* And development of new tools in a **post-AI world** because now we can
-* And on **building a community** and allowing the community to profit from the platform
+* **Open Source**—not a commercial enterprise
+* **Not based on PHP**—but in React and other JavaScript modern frameworks
+* **Not headless CSM**—but a full frontend no-code admin panel
+* Focused on **3rd party plugins**—not proprietary technology
+* For **quick integration** of existing web tools (plugin as in plug and play)—not slow implementation through sprints and consultancies
+* And development of new tools in a **post-AI world**—because now we can
+* And on **building a community** and allowing the community to profit from the platform—and not doing everything by ourselves
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/70cd1214-85bd-4fc5-ad23-fdd322571c0d)
 
