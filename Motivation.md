@@ -2,7 +2,7 @@
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/10c29624-5f54-4495-b621-5aef46458de9)
 
-## It powers 40% of the web (not 40% of blogs, 40% of all websites in the world)
+## It powers 40% of the web (not only of blogs, but of all websites in the world)
 
 
 
