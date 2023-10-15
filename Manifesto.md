@@ -1,3 +1,5 @@
+## WebCrumbs Manifesto
+
 ### Build in Public
 Transparency is our bedrock. Development isn't hidden behind closed doors. By building in public, we invite community scrutiny and collective wisdom.
 
