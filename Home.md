@@ -2,7 +2,7 @@
 
 Greetings, developer, content creator, or curious visitor! You're at the heart of WebCrumbs' knowledge base. Feel free to explore the sidebar to dive deeper into what makes WebCrumbs a game-changing CMS.
 
-## Quick Links
+## Contents
 
 - **Home** - You're here already! 🎉
 - **FAQs** - Answers to your burning questions.
