@@ -12,7 +12,7 @@
   - [Is Open Source communism?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-Is-Open-Source-communism%3F)
   - [Why now?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-Why-now%3F)
   - [WordPress works with React?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-WordPress-works-with-React%3F)
-- WebCrumbs vs.
+- WebCrumbs vs. the world
   - [Contentful](https://github.com/webcrumbs-community/webcrumbs/wiki/X:-WebCrumbs-vs.-Contentful)
   - [Craft CMS](https://github.com/webcrumbs-community/webcrumbs/wiki/X:-WebCrumbs-vs.-Craft-CMS)
   - [Drupal](https://github.com/webcrumbs-community/webcrumbs/wiki/X:-WebCrumbs-vs.-Drupal)
