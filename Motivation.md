@@ -4,7 +4,7 @@
 
 ## It powers 40% of the web (not only of blogs, but of all websites in the world)
 
-![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/e2b57e8e-a3b3-497c-a8d1-37e14b38a2ef)
+![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/550a1cd2-fcb0-4b8a-9081-180a5d14e888)
 
 ## It's so big that it's referred to as the WordPress Economy
 
