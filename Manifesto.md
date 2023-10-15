@@ -1,5 +1,3 @@
-## WebCrumbs Manifesto
-
 1. **Build in Public**: Transparency invites community scrutiny and collective wisdom.
    
 2. **Everything is a Plugin**: Features are plugins, simplifying customization.
