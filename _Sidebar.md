@@ -3,7 +3,6 @@
 - [Manifesto](https://github.com/webcrumbs-community/webcrumbs/wiki/Manifesto)
 - [Motivation](https://github.com/webcrumbs-community/webcrumbs/wiki/Motivation)
 - [Roadmap](https://github.com/webcrumbs-community/webcrumbs/wiki/Roadmap)
-- [Thoughts](https://github.com/webcrumbs-community/webcrumbs/wiki/Thoughts)
 - [Uniqueness](https://github.com/webcrumbs-community/webcrumbs/wiki/Uniqueness)
 - FAQ
   - [Have any questions?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-Have-any-questions%3F)
