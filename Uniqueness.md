@@ -14,4 +14,4 @@ Open Source: Given its open-source nature, it offers the freedom to customize an
 
 All-in-One Solution: With its plugin architecture, WebCrumbs aspires to be a one-stop shop for all your CMS needs, reducing the need for external integrations or services.
 
-Future-Proof: Built on modern web technologies, it aims to be sustainable in the long run, easily adaptable to future trends and updates.
+Future-Proof: Built on modern web technologies, it aims to be sustainable in the long run, easily adaptable to future trends and updates. Plugins can change. Webcrumbs remain.
