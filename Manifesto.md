@@ -7,7 +7,7 @@ Transparency is our bedrock. Development isn't hidden behind closed doors. By bu
 Modularity is key. Features and functionalities are implemented as plugins, making it easy to tailor WebCrumbs to your exact needs.
 
 ### Allow the Community to Profit
-Open-source shouldn't mean open for exploitation. Community contributors should reap the rewards of their labor, be it through revenue-sharing, recognition, or other tangible benefits.
+Open-source shouldn't mean open for exploitation. Community contributors should reap the rewards of their labor, be it through premium plugins, recognition, or other tangible benefits.
 
 ### Automate, Automate, Automate
 Efficiency is no small feat; it's a mandate. From build processes to content delivery, we aim to automate the mundane and the complex, freeing human talent for what humans do best.
