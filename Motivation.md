@@ -16,6 +16,8 @@
 
 ## Aversion to PHP is a real thing among young developers
 
+<img src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/6919456b-9e01-4598-93b8-5e0bb0c528d3" width="300"/>
+<br/>
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/e1a60fb0-28b5-4d2c-bf40-0d4ce32d7c5b">
 <img width="653" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/b5a8c94d-ac17-4486-ad03-1a4ffd4cef8b">
 
@@ -25,21 +27,29 @@
 
 ## People dislike PHP but are still using Wordpress
 
+<img src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/6919456b-9e01-4598-93b8-5e0bb0c528d3" width="300"/>
+<br/>
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/24e345bc-c796-45d7-8416-4b87a0847ecb">
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/bf99ea6c-6ecb-42e4-bbb3-36edf06c84eb">
 
 ## But interest for Wordpress is declining
 
+<img width="300" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/59a2b4e8-8065-4dc1-903c-a51405b24e7e"/>
+<br/>
 <img width="178" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/9dc46bf8-ed91-4c22-9916-9e6deb842eb6">
 <img width="1126" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/7ac78960-824b-4d31-9317-be3d8f452676">
 
 ## While interest for React is rising
 
+<img width="300" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/59a2b4e8-8065-4dc1-903c-a51405b24e7e"/>
+<br/>
 <img width="210" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/8e67f943-3660-43ee-a5bd-8c6bbcd26f01">
 <img width="1126" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/46477ff6-ac42-4663-bcf8-9d7fbd506b14">
 
 ## The breakout of React is global
 
+<img width="300" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/59a2b4e8-8065-4dc1-903c-a51405b24e7e"/>
+<br/>
 <img width="548" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/3a801fe4-d303-4b1b-8bcb-3e3a9ee459a6">
 <img width="490" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/a3131c5a-baf8-48e1-83fd-f636538f77b7">
 
