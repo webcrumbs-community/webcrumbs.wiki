@@ -1,23 +1,16 @@
 ## WebCrumbs Manifesto
 
-### Build in Public
-Transparency is our bedrock. Development isn't hidden behind closed doors. By building in public, we invite community scrutiny and collective wisdom.
+1. **Build in Public**: Transparency invites community scrutiny and collective wisdom.
+   
+2. **Everything is a Plugin**: Features are plugins, simplifying customization.
 
-### Everything is a Plugin
-Modularity is key. Features and functionalities are implemented as plugins, making it easy to tailor WebCrumbs to your exact needs.
+3. **Allow the Community to Profit**: Contributors can reap rewards with premium plugins and recognition.
 
-### Allow the Community to Profit
-Open-source shouldn't mean open for exploitation. Community contributors should reap the rewards of their labor, be it through premium plugins, recognition, or other tangible benefits.
+4. **Automate, Automate, Automate**: We aim for efficiency through automation.
 
-### Automate, Automate, Automate
-Efficiency is no small feat; it's a mandate. From build processes to content delivery, we aim to automate the mundane and the complex, freeing human talent for what humans do best.
+5. **Decentralize Governance**: Distributed control empowers active community members.
 
-### Decentralize Governance
-Power shouldn't be confined to a central authority. Through decentralized governance, we aim to distribute control, letting those who are actively involved have a say in the project's direction.
+6. **Development Meets Business**: Bridging the gap between tech and business for mutual benefit.
 
-### Development Meets Business
-We bridge the gap between developers and business stakeholders, ensuring that both parties can leverage the platform to achieve their respective goals.
-
-**Join the movement. Become a part of our ever-expanding universe.**
-
+**Join the movement.**  
 [Star WebCrumbs on GitHub](https://github.com/webcrumbs-community/webcrumbs)
