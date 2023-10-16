@@ -24,7 +24,7 @@ npm init -y
 Install Webpack and the Webpack CLI as dev dependencies.
 
 ```
-npm install --save-dev webpack webpack-cli webpack-dev-server html-webpack-plugin
+npm install --save-dev webpack webpack-cli webpack-dev-server html-webpack-plugin nodemon
 ```
 
 ## Step 3: Configure Webpack
