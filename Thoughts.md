@@ -2,8 +2,6 @@
 
 > _Webcrumbs is Wordpress for React._
 
-> _Webcrumbs doesn't reinvent the wheel. It assembles the vehicle with the existing pieces._
-
 > _Webcrumbs is what reusability actually means._
 
 > _Invision a world were there are more plugins and less libraries and you'll understand Webcrumbs._
@@ -17,6 +15,10 @@
 > _Webcrumbs is actionable Product Hunt: one-click and it's live on your website._
 
 > _Webcrumbs is not a competitor. It is a distributor._
+
+> _Webcrumbs is the butter that bind the pieces together._
+
+> _Webcrumbs doesn't reinvent the wheel. It assembles the vehicle with the existing pieces._
 
 > _Webcrumbs is like a portal to Storybook: I can integrate components with no efforts._
 
