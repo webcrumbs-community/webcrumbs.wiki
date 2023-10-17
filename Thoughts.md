@@ -8,9 +8,11 @@
 
 > _Webcrumbs is a portal to Storybook._
 
+> _Webcrumbs solves real-world problems of real-world teams._
+
 > _Invision a world were there are more plugins and less libraries._
 
-> _Everything can be a plugin_
+> _Everything can be a plugin._
 
 * Plugin for quick deploy at Heroku/Vercel/AWS
 * Plugin for Real-Time Collaboration
