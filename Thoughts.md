@@ -10,7 +10,8 @@ Fast, extensible, scalable.
 
 > _Invision a world were there are more plugins and less libraries._
 
-Everything can be a plugin:
+> _Everything can be a plugin_
+
 * Plugin for quick deploy at Heroku/Vercel/AWS
 * Plugin for Real-Time Collaboration
 * Plugin for Voice Commands
