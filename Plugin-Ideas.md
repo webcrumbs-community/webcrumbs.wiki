@@ -1,4 +1,5 @@
-* Plugin for quick deploy at Heroku/Vercel/AWS
+* Plugin for One-Click Deploy at Heroku/Vercel/AWS
+* Plugin for Extracting Design Systems
 * Plugin for Real-Time Collaboration
 * Plugin for Voice Commands
 * Plugin for Content Personalization
