@@ -2,7 +2,7 @@
 
 ![schema](https://github.com/webcrumbs-community/webcrumbs/blob/main/src/img/schema.png)
 
-# Design choices and trade-offs
+# Architecture choices and trade-offs
 ## Frontend Application
 * [x] Micro-Frontend Applications
 * [ ] Single Page Application
