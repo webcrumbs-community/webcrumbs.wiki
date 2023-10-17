@@ -18,4 +18,6 @@
 
 > _Webcrumbs is like a portal to Storybook: I can integrate components with no efforts._
 
-> _Webcrumbs is not a competitor. It is a distributor ._
+> _Webcrumbs is not a competitor. It is a distributor._
+
+> _Webcrumbs is too big not to be built._
