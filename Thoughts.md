@@ -10,7 +10,7 @@
 
 > _Webcrumbs solves real-world problems for real-world teams._
 
-> _Webcrumbs doesn't reinvent the wheel. It assemble the vehicle with the existing pieces._
+> _Webcrumbs doesn't reinvent the wheel. It assembles the vehicle with the existing pieces._
 
 > _Invision a world were there are more plugins and less libraries and you'll understand Webcrumbs._
 
