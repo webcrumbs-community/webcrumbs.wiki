@@ -1,4 +1,4 @@
-Fast, extensible, scalable.
+> _Webcrumbs is fast, extensible, scalable._
 
 > _Webcrumbs is Wordpress for React._
 
