@@ -14,7 +14,7 @@
 
 > _Invision a world were there are more plugins and less libraries and you'll understand Webcrumbs._
 
-> _Everything can be a plugin in Webcrumbs._
+> _Everything can be a plugin for Webcrumbs._
 
 * Plugin for quick deploy at Heroku/Vercel/AWS
 * Plugin for Real-Time Collaboration
