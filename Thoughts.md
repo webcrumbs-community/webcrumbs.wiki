@@ -4,7 +4,9 @@ Fast, extensible, scalable.
 
 > _Webcrumbs is the next level of abstraction after Webpack._
 
-> _Webcrumbs is actionable Storybook._
+> _Webcrumbs is actionable Product Hunt._
+
+> _Webcrumbs is a portal to Storybook._
 
 > _Invision a world were there are more plugins and less libraries._
 
