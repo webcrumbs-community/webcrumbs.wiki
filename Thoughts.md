@@ -12,6 +12,8 @@
 
 > _Webcrumbs doesn't reinvent the wheel. It assembles the vehicle with the existing pieces._
 
+> _Webcrumbs is what reusability actually means._
+
 > _Invision a world were there are more plugins and less libraries and you'll understand Webcrumbs._
 
 > _Everything can be a plugin for Webcrumbs._
