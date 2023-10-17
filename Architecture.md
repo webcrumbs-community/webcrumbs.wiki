@@ -34,6 +34,8 @@
 * [ ] Edge-Side Composition
 * [ ] Server-Side Composition
 
+* [ ] Siteless UIs
+
 ### Form
 * [ ] Iframes
 * [x] Transclusion
