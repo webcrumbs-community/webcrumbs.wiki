@@ -4,9 +4,9 @@
 
 > _Webcrumbs is the next level of abstraction after Webpack._
 
-> _Webcrumbs is actionable Product Hunt._
+> _Webcrumbs is actionable Product Hunt: one-click and it's live on your website._
 
-> _Webcrumbs is a portal to Storybook._
+> _Webcrumbs is like a portal to Storybook: integrate components with no efforts._
 
 > _Webcrumbs solves real-world problems for real-world teams._
 
