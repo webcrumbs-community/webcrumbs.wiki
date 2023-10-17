@@ -10,7 +10,7 @@
 
 > _Everything can be a plugin for Webcrumbs._
 
-> _Webcrumbs plugins solves real-world problems for real-world teams._
+> _Webcrumbs plugins solve real-world problems for real-world teams._
 
 > _Webcrumbs is the next level of abstraction after Webpack._
 
