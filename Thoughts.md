@@ -6,7 +6,7 @@
 
 > _Webcrumbs is actionable Product Hunt: one-click and it's live on your website._
 
-> _Webcrumbs is like a portal to Storybook: integrate components with no efforts._
+> _Webcrumbs is like a portal to Storybook: I can integrate components with no efforts._
 
 > _Webcrumbs solves real-world problems for real-world teams._
 
