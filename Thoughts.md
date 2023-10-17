@@ -1,7 +1,12 @@
 Fast, extensible, scalable.
 
-Webcrumbs is the next level of abstraction after Webpack.
-Webcrumbs is actionable Storybook.
+> _Webcrumbs is Wordpress for React._
+
+> _Webcrumbs is the next level of abstraction after Webpack._
+
+> _Webcrumbs is actionable Storybook._
+
+> _Invision a world were there are more plugins and less libraries._
 
 Everything can be a plugin:
 * Plugin for quick deploy at Heroku/Vercel/AWS
