@@ -40,10 +40,11 @@
 * [ ] Client-side
 
 ## Micro-Frontends Communication with Container
-* [ ] Eventbus
-* [ ] Custom event
+* [ ] Event Emitter
+* [ ] Custom Events
+* [ ] Reactive Streams with Pub/Sub Pattern
 * [ ] Web Storage
-* [ ] Cookie
+* [ ] Cookies
 * [ ] URL
 
 ## Micro-Frontend Building
