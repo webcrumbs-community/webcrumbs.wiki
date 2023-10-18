@@ -6,8 +6,8 @@
 
 ## The new generation of developers prefer modern frameworks based on JavaScript over PHP.
 
-## The architecture framework behind Webcrumbs is growing in popularity.
-
+## The architecture framework behind Webcrumbs is growing in popularity. Books on the topic are 7 years-old at most.
+ 
 <p align="right">
 <img width="158" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/8fd795ee-0df3-4302-9f8f-217b134a352f">
 </p>
