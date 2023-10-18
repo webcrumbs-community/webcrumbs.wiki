@@ -34,10 +34,6 @@
 * [ ] Edge-Side Composition
 * [ ] Server-Side Composition
 
-### Form
-* [ ] Iframes
-* [x] Transclusion
-
 ## Micro-Frontends Routing
 * [x] Origin
 * [x] CDN
@@ -49,6 +45,11 @@
 * [ ] Web Storage
 * [ ] Cookie
 * [ ] URL
+
+## Micro-Frontend Building
+* [x] Webpack Federation Module
+* [ ] Iframes
+* [?] Web Components
 
 # Notes
 
