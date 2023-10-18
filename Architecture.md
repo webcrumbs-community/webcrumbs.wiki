@@ -19,6 +19,10 @@
 * [ ] Conway's Law (imitate reality)
 * [x] Conway's maneuver (design as it should be)
 
+## Integration Moment
+* [x] Run-time Integration
+* [ ] Built-time Integration
+
 ## Micro-Frontends Definition
 * [x] Horizontal split
 * [ ] Vertical split
@@ -58,7 +62,3 @@
 ## Observability
 
 > _"If there isn't much observability inside our system, let's invest time to create it. Doing so will pay off the moment we start identifying our micro-frontends. Without dashboards and metrics, we are blind to how our users operate inside our applications."_ (Building Micro-Frontends, p. 24).
-
-***
-
-We'll be using **Run-Time Integration**--instead of Built-## Time Integration. Upsides: independent deploy, without the need of redeploying the container. Downsides: tooling and setup is more complicated (enters Webcrumbs). **Webpack Module Federation**.
