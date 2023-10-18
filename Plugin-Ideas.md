@@ -1,4 +1,10 @@
+* Plugin for Clark login
+* Plugin for OAuth login
+* Plugin for Ably Real-Time Notifications
 * Plugin for One-Click Deploy at Heroku/Vercel/AWS
+* Plugin for Google Analytics
+* Plugin for Microsoft Clarity
+
 * Plugin for Extracting Design Systems
 * Plugin for Real-Time Collaboration
 * Plugin for Voice Commands
