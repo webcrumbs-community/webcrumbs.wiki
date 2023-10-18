@@ -30,17 +30,23 @@
 * Supporting Subdomains: Plugins extending the dashboard
 
 ## Micro-Frontends Composition
-* [ ] Client-Side Composition
+* [x] Client-Side Composition
 * [ ] Edge-Side Composition
 * [ ] Server-Side Composition
-
-* [ ] Siteless UIs
 
 ### Form
 * [ ] Iframes
 * [x] Transclusion
 
+## Micro-Frontends Routing
+* [x] Origin
+* [x] CDN
+* [ ] Client-side
+
 # Notes
+
+* [ ] Siteless UIs?
+
 ## Observability
 
 > _"If there isn't much observability inside our system, let's invest time to create it. Doing so will pay off the moment we start identifying our micro-frontends. Without dashboards and metrics, we are blind to how our users operate inside our applications."_ (Building Micro-Frontends, p. 24).
