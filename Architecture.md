@@ -25,10 +25,6 @@
 
 > _"With the horizontal split, multiple micro-frontends will be on the same view. Multiple teams will be responsible for parts of the view and will need to coordinate their efforts. This approach provides great flexibility considering we can even reuse some micro-frontends in different views, although it also requires more discipline and governance for not ending up with hundreds of micro-frontends in the same project."_ (Building Micro-Frontends, p. 24).
 
-### Subdomain Types
-* Code Subdomains: Plugins extending the website
-* Supporting Subdomains: Plugins extending the dashboard
-
 ## Micro-Frontends Composition
 * [x] Client-Side Composition
 * [ ] Edge-Side Composition
@@ -43,9 +39,21 @@
 * [x] CDN
 * [ ] Client-side
 
+## Micro-Frontends Communication with Container
+* [ ] Eventbus
+* [ ] Custom event
+* [ ] Web Storage
+* [ ] Cookie
+* [ ] URL
+
 # Notes
 
 * [ ] Siteless UIs?
+
+## Plugins Scopes
+* Frontend Components
+* Dashboard Components
+* Config Components
 
 ## Observability
 
@@ -53,4 +61,4 @@
 
 ***
 
-We'll be using **Run-Time Integration**--instead of Built-Time Integration. Upsides: independent deploy, without the need of redeploying the container. Downsides: tooling and setup is more complicated (enters Webcrumbs). **Webpack Module Federation**.
+We'll be using **Run-Time Integration**--instead of Built-## Time Integration. Upsides: independent deploy, without the need of redeploying the container. Downsides: tooling and setup is more complicated (enters Webcrumbs). **Webpack Module Federation**.
