@@ -49,7 +49,7 @@
 ## Micro-Frontend Building
 * [x] Webpack Federation Module
 * [ ] Iframes
-* [?] Web Components
+* [ ] Web Components
 
 # Notes
 
