@@ -6,7 +6,7 @@
 
 ## The new generation of developers prefer modern frameworks based on JavaScript over PHP.
 
-## The architecture framework behind Webcrumbs was (re)discovered in 2015.
+## The architecture framework behind Webcrumbs is growing in popularity.
 
 <p align="right">
 <img width="158" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/8fd795ee-0df3-4302-9f8f-217b134a352f">
