@@ -12,11 +12,11 @@
 
 > _Webcrumbs is the next level of abstraction after Webpack._
 
-> _Webcrumbs is actionable Product Hunt: one-click and it's live on your website._
+> _Webcrumbs is actionable Product Hunt: one-click and the best inovations are live on your website._
 
-> _Webcrumbs is not a competitor. It is a distributor._
+> _Webcrumbs is not a competitor; it’s a distributor._
 
-> _Webcrumbs is the butter that bind the pieces together._
+> _Webcrumbs is the butter that binds the pieces together._
 
 > _Webcrumbs doesn't reinvent the wheel. It assembles the vehicle with the existing pieces._
 
