@@ -1,5 +1,7 @@
 * Plugin for Clark login
 * Plugin for OAuth login
+
+* Plugin to report in-browser performance issues
 * Plugin for Ably Real-Time Notifications
 * Plugin for One-Click Deploy at Heroku/Vercel/AWS
 * Plugin for Google Analytics
