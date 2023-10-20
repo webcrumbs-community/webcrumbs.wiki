@@ -1,0 +1,1 @@
+WebCrumbs is an open-source initiative and welcomes contributions from developers. Whether it's by proposing new plugins, improving the existing architecture, or providing feedback, every contribution is valuable. Engage with the [WebCrumbs community](https://github.com/webcrumbs-community/webcrumbs) on GitHub to learn more about how you can contribute.
