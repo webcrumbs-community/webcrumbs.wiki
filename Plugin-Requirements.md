@@ -1,11 +1,12 @@
 From plugin to container:
-- Name, author, license, etc.
-- Dependencies
+- Name, author, license, version, dependencies, etc.
 - Components to show on the frontend
 - Component to show on the admin panel
-- Fallback for both
+- Component to show on the dashboard
+- Fallbacks
 - Required authorizations (CRUD)
 
 From container to plugin:
 - State
 - Authorized functions (CRUD)
+- Cache fallbacks
