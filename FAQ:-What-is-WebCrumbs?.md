@@ -1,0 +1,1 @@
+WebCrumbs is not just another library or package; it's an admin panel designed for React applications. Think of it as your cockpit, a centralized hub from which you can add functionality to your React websites like if you were adding a plugin to a WordPress blog.
