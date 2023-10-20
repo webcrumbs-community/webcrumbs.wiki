@@ -1,5 +1,7 @@
 ## The way we use websites changed. It’s not only about content anymore. Interactivity matters. Static websites aren't enough.
 
+> _Tools and frameworks are changing fast. Sophisticated frontend development started in 2005, the Web 2.0 era, with Ruby on Rails, Prototype.js, and Ajax, which were essential to bringing interactivity to the (at that time) mostly static web. But a lot has changed since then. Frontend development transformed from “making the HTML pretty with CSS” to a professional field of engineering. To deliver good work, a web developer nowadays weds to know topics like responsive design, usability, web performance, reusable components, testability, accessibility, security, and the change in web standards and their browser support. The evolution of frontend tools, libraries and frameworks enabled us to build higher-quality and more capable web applications to meet the rising expectations of our users. Tools like Webpack, Babel, Angular, React, Vue.js, Stencil and Svelte play a vital role today, but, likely, we haven’t reached the end of this evolution yet. Being able to adopt a new technology when it makes sense is an essential asset for your teams and your company._ (Micro Frontends in Action, by Michael Geers).
+
 ## Performance became an issue. Users spend more time on fast loading websites.
 
 ## AI will change the way we build websites. Plug-ins for which there is already a demand will find a 10x way that’s easier to implement.
