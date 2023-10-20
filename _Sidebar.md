@@ -13,6 +13,7 @@
   - [How does WebCrumbs work?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-How-does-WebCrumbs-work%3F)
   - [Library vs Plugin](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-Library-vs-Plugin)
   - [Components vs Plugin](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-Components-vs-Plugin)
+  - [Browser Extensions vs Plugin](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-Extensions-vs-Plugin)
   - [How can the community contribute?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-Community-Contributions)
   - [What are the next steps with WebCrumbs?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-Next-Steps)
   - [Is it another CMS?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-Is-it-another-CMS%3F)
