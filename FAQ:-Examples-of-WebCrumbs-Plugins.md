@@ -22,8 +22,4 @@ Nobody wants to mess with laws and dragons. Add a GDPR compliance feature to you
 
 ### Next Steps
 
-Ready to start adding these magical plugins to your React castle? Follow the treasure map here: [Installing WebCrumbs Plugins](https://github.com/webcrumbs-community/webcrumbs/wiki/Installing-WebCrumbs-Plugins)
-
----
-
 Eager to create your own spellbinding plugins for the WebCrumbs community? Your wizarding journey starts here: [WebCrumbs GitHub Repo](https://github.com/webcrumbs-community/webcrumbs).
