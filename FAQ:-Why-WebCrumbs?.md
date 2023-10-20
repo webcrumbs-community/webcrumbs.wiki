@@ -1,0 +1,1 @@
+WebCrumbs aims to alleviate that pain by offering an intuitive, drag-and-drop interface. This allows both developers and non-developers to create complex React applications without diving deep into code.
