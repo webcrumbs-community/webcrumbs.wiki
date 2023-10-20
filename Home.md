@@ -29,11 +29,11 @@ One of the key pillars of WebCrumbs is its open-source nature. We welcome and en
 - [Submit an issue](https://github.com/webcrumbs-community/webcrumbs/issues)
 - Contribute to our [Roadmap](#)
 
-<img src="https://github.com/webcrumbs-community/webcrumbs/blob/main/src/img/logo.png" width="300px"/>
-
 ## Stay Updated
 
 To keep up with the latest updates and features, don't forget to [**star our GitHub repository**](https://github.com/webcrumbs-community/webcrumbs).
+
+<img src="https://github.com/webcrumbs-community/webcrumbs/blob/main/src/img/logo.png" width="300px"/>
 
 ## Frequent asked questions
 
