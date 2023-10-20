@@ -10,16 +10,19 @@ See also: [Architecture](https://github.com/webcrumbs-community/webcrumbs/wiki/A
 - [x] Prepare project to Hacktoberfest 2023
 - [x] Test interest: 100 stars? - 🥳 achieved on October 8, 2023!
 - [x] Test interest: 5 contributors? - 💃 achieved on October 6, 2023! 
+- [ ] Launch on Product Hunt
 
 ### Launch the initial code
 
 - [x] Have a first initial admin panel UI at `/admin` using nextjs and typescript
-- [ ] Implement authentication for the admin panel at `/admin` using next auth - [#40](https://github.com/webcrumbs-community/webcrumbs/issues/40)
+- [x] Implement authentication for the admin panel at `/admin` using next auth
 - [x] Have a first simple website at `/demo` using react
 - [ ] Generate a bundle of the admin panel at `/src` with webpack and add to the website at `/demo` with <script> - [#51](https://github.com/webcrumbs-community/webcrumbs/issues/51)
 - [x] Have a first basic plugin at `/plugins` using webpack - [#51](https://github.com/webcrumbs-community/webcrumbs/issues/52)
 - [ ] Add a plugins page to the admin panel at **/admin**, listing all plugins from `/plugins` - Blocked by [#51](https://github.com/webcrumbs-community/webcrumbs/issues/52)
 - [ ] Add the first plugin to the `/demo` using the admin panel - Blocked by [#51](https://github.com/webcrumbs-community/webcrumbs/issues/52)
+
+- [ ] Have a plug-in boilerplate in each main framework
 - [ ] Divide visibility of the first plugin into two groups of visitors (A/B)
 
 ### Launch the landing page
