@@ -1,0 +1,3 @@
+- **Library**: A library is like a toolkit full of various instruments you can use to build something from scratch. For instance, consider `axios`, a popular HTTP client library. It provides the means to make HTTP requests, but how you use it, when you call it, and what you do with the data is entirely up to you. They solve development problems.
+
+- **Plugin**: A WebCrumbs plugin is a ready-to-implement feature that you can add to your React application. Unlike a library, it's not just a tool; it's a fully-functioning piece of your app puzzle. Examples are chatbot plugins and payment gateways plugins. They solve business problems.
