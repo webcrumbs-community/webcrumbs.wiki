@@ -19,6 +19,24 @@ Greetings, developer, content creator, or curious visitor! You're at the heart o
 - **Open Source**: Freedom to customize.
 - **Community-Driven**: Made better by you.
 
+### Community Contributions
+
+One of the key pillars of WebCrumbs is its open-source nature. We welcome and encourage community contributions. Whether it's creating a new plugin, improving existing ones, or enhancing our documentation, there's a place for you here.
+
+## Have a Question or Suggestion?
+
+- Open a [discussion](https://github.com/webcrumbs-community/webcrumbs/discussions)
+- [Submit an issue](https://github.com/webcrumbs-community/webcrumbs/issues)
+- Contribute to our [Roadmap](#)
+
+<img src="https://github.com/webcrumbs-community/webcrumbs/blob/main/src/img/logo.png" width="300px"/>
+
+## Stay Updated
+
+To keep up with the latest updates and features, don't forget to [**star our GitHub repository**](https://github.com/webcrumbs-community/webcrumbs).
+
+## Frequent asked questions
+
 ### What is WebCrumbs?
 
 WebCrumbs is not just another library or package; it's an admin panel designed for React applications. Think of it as your cockpit, a centralized hub from which you can add functionality to your React websites like if you were adding a plugin to a WordPress blog. 
@@ -36,20 +54,4 @@ WebCrumbs will provide a collection of community-powered plugins that seamlessly
 - **Library**: A library is like a toolkit full of various instruments you can use to build something from scratch. For instance, consider `axios`, a popular HTTP client library. It provides the means to make HTTP requests, but how you use it, when you call it, and what you do with the data is entirely up to you. They solve development problems.
 
 - **Plugin**: A WebCrumbs plugin is a ready-to-implement feature that you can add to your React application. Unlike a library, it's not just a tool; it's a fully-functioning piece of your app puzzle. Examples are chatbot plugins and payment gateways plugins. They solve business problems.
-
-### Community Contributions
-
-One of the key pillars of WebCrumbs is its open-source nature. We welcome and encourage community contributions. Whether it's creating a new plugin, improving existing ones, or enhancing our documentation, there's a place for you here.
-
-## Have a Question or Suggestion?
-
-- Open a [discussion](https://github.com/webcrumbs-community/webcrumbs/discussions)
-- [Submit an issue](https://github.com/webcrumbs-community/webcrumbs/issues)
-- Contribute to our [Roadmap](#)
-
-<img src="https://github.com/webcrumbs-community/webcrumbs/blob/main/src/img/logo.png" width="300px"/>
-
-## Stay Updated
-
-To keep up with the latest updates and features, don't forget to [**star our GitHub repository**](https://github.com/webcrumbs-community/webcrumbs).
 
