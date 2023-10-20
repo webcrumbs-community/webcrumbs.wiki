@@ -8,10 +8,17 @@
 - [Uniqueness](https://github.com/webcrumbs-community/webcrumbs/wiki/Uniqueness)
 - FAQ
   - [Have any questions?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-Have-any-questions%3F)
+  - [What is WebCrumbs?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-What-is-WebCrumbs%3F)
+  - [Why WebCrumbs?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-Why-WebCrumbs%3F)
+  - [How does WebCrumbs work?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-How-does-WebCrumbs-work%3F)
+  - [Library vs Plugin: What's the Difference?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-Library-vs-Plugin)
+  - [How can the community contribute?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-Community-Contributions)
+  - [What are the next steps with WebCrumbs?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-Next-Steps)
   - [Is it another CMS?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-Is-it-another-CMS%3F)
   - [Is Open Source communism?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-Is-Open-Source-communism%3F)
   - [Why now?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-Why-now%3F)
   - [WordPress works with React?](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-WordPress-works-with-React%3F)
+  - [Examples of WebCrumbs Plugins](https://github.com/webcrumbs-community/webcrumbs/wiki/FAQ:-Examples-of-WebCrumbs-Plugins)
 - WebCrumbs vs. the world
   - [Contentful](https://github.com/webcrumbs-community/webcrumbs/wiki/X:-WebCrumbs-vs.-Contentful)
   - [Craft CMS](https://github.com/webcrumbs-community/webcrumbs/wiki/X:-WebCrumbs-vs.-Craft-CMS)
