@@ -14,8 +14,4 @@ WebCrumbs takes React Plugins to the next level by offering a no-code interface 
 
 ### Next Steps
 
-Now that you understand the difference, are you ready to supercharge your React projects with WebCrumbs plugins? Learn how to get started here: [Installing WebCrumbs Plugins](https://github.com/webcrumbs-community/webcrumbs/wiki/Installing-WebCrumbs-Plugins).
-
----
-
 If solving business problems in React is your forte, your contributions are invaluable to the WebCrumbs community. Begin your journey of contribution right here: [WebCrumbs GitHub Repo](https://github.com/webcrumbs-community/webcrumbs).
