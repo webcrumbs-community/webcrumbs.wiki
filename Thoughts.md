@@ -22,6 +22,8 @@
 
 > _Webcrumbs is a global micro frontend architecture._
 
-> _Webcrumbs follows Jeff Bezos’s two-pizzas team rule: small specialised plug-in teams are better than a full company engineering every little detail_
+> _Webcrumbs follows Jeff Bezos’s two-pizzas team rule: small specialised plugin teams are better than a full company engineering every little detail_
+
+> _Webcrumbs plugin teams are powerful squads._
 
 > _Webcrumbs is just too important not to be built._
