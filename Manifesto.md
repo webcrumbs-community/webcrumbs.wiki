@@ -1,6 +1,6 @@
 1. **Built in Public**: Transparency invites community scrutiny and collective wisdom.
 
-2. **Decentralize Governance**: Command and control? Nah. We distribute power among our community members, letting everyone have a say.
+2. **Decentralized Governance**: Command and control? Nah. We distribute power among our community members, letting everyone have a say.
 
 3. **Accessibility and Inclusion**: We choose tools and languages most folks are comfy with, making sure that everyone can join in the fun.
 
