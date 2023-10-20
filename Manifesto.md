@@ -9,3 +9,5 @@
 5. **Automate, Automate, Automate**: We aim for efficiency through automation.
 
 6. **Plain English Over Computer Gimmickry**: Cut the jargon. Clear, understandable language is how we roll.
+
+7. **Education and Growth**: Skill-building is part of the deal. From newbie to expert, there's always room to grow.
