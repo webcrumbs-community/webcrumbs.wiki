@@ -20,6 +20,6 @@
 
 > _Webcrumbs doesn't reinvent the wheel. It assembles the vehicle with the existing pieces._
 
-> _Webcrumbs is like a portal to Storybook: I can integrate components with no efforts._
+> _Webcrumbs is a global micro frontend architecture._
 
 > _Webcrumbs is just too important not to be built._
