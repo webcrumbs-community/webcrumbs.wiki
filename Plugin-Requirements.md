@@ -9,4 +9,7 @@ From plugin to container:
 From container to plugin:
 - State
 - Authorized functions (CRUD)
+
+Container:
 - Cache fallbacks
+- Timeout
