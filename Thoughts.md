@@ -4,7 +4,7 @@
 
 > _Webcrumbs is what reusability actually means._
 
-> _Invision a world were there are more plugins and less libraries and you'll understand Webcrumbs._
+> _Invision a world were there are more focus on plugins and less on libraries and you'll understand Webcrumbs._
 
 > _Everything can be a plugin for Webcrumbs._
 
