@@ -14,7 +14,7 @@
 
 > _Webcrumbs is actionable Product Hunt: one-click and the best inovations are live on your website._
 
-> _Webcrumbs is not a competitor; it’s a distributor._
+> _Webcrumbs is not another website builder; it’s a distributor._
 
 > _Webcrumbs is the butter that binds the pieces together._
 
