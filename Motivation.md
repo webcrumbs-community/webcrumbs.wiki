@@ -25,7 +25,7 @@
 
 <img width="974" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/f699fb11-6de5-4502-8ed2-99a2c76721f2">
 
-## People dislike PHP but are still using Wordpress
+## People don’t think PHP is equipped for the modern world but are still using Wordpress
 
 <img src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/6919456b-9e01-4598-93b8-5e0bb0c528d3" width="300"/>
 <br/>
