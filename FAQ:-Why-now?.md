@@ -28,6 +28,8 @@ The architecture framework propelling WebCrumbs is gaining traction, shedding it
 
 <img width="1113" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/bbc01e8d-60ea-47fb-a3ae-93dd61059c65">
 
+Plus, Webpack 5 and module federation were launched in October 2020.
+
 WebCrumbs embodies a forward-looking vision, aligning with the current trends and future directions of web development. It's not just a product of its time, but a precursor to the next wave of web development innovation.
 
 For more insights or to contribute to this evolving narrative, engage with the [WebCrumbs community](https://github.com/webcrumbs-community/webcrumbs) on GitHub.
