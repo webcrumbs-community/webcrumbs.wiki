@@ -36,7 +36,19 @@
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/24e345bc-c796-45d7-8416-4b87a0847ecb">
 <img width="660" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/bf99ea6c-6ecb-42e4-bbb3-36edf06c84eb">
 
-## But interest for Wordpress is declining
+## But Wordpress is slow
+
+![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/465d9a79-8213-4ef1-aaf9-5313468e6381)
+
+## It also has security issues
+
+![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/b1f46d28-228c-4878-bb7f-08167d2c2b87)
+
+## It is better for static and less interactive sites
+
+![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/1a02dc70-dac3-4737-932c-b0bb55a63941)
+
+## So interest for Wordpress is declining
 
 <img width="300" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/59a2b4e8-8065-4dc1-903c-a51405b24e7e"/>
 <br/>
