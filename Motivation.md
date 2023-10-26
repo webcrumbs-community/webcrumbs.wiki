@@ -2,9 +2,13 @@
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/10c29624-5f54-4495-b621-5aef46458de9)
 
-## It powers 40% of the web (not only of blogs, but of all websites in the world)
+## It powers 42% of the web (not only of blogs, but of all websites in the world)
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/550a1cd2-fcb0-4b8a-9081-180a5d14e888)
+
+## Next in line is Shopify with 3 or 4%
+
+![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/9baa77f4-bb99-4cd1-9445-236016d0b0b8)
 
 ## It's so big that it's referred to as the WordPress Economy
 
