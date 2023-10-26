@@ -46,7 +46,7 @@
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/b1f46d28-228c-4878-bb7f-08167d2c2b87)
 
-## It is not made for interactive sites
+## And it is not made for interactive sites
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/1a02dc70-dac3-4737-932c-b0bb55a63941)
 
