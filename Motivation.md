@@ -40,6 +40,8 @@
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/465d9a79-8213-4ef1-aaf9-5313468e6381)
 
+<img width="1202" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/1677788f-1437-4dbe-8846-f7ad7c16ad8d">
+
 ## It also has security issues
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/b1f46d28-228c-4878-bb7f-08167d2c2b87)
