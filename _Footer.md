@@ -1,1 +1,1 @@
-**Webcrumbs is Wordpress for React**. And we need your support! Make sure to ⭐️ the repository and spread the word.
+**Webcrumbs is Wordpress for React**. And we need your support! Make sure to ⭐️ the repository and spread the word. ![Analytics](https://www.google-analytics.com/collect?v=1&t=pageview&tid=G-2CMHQ8M349&cid=555&dl=https%3A%2F%2Fgithub.com%2Fwebcrumbs-community%2Fwebcrumbs%2Fwiki%2FArchitecture&dt=Architecture)
