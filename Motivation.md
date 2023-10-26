@@ -18,7 +18,7 @@
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/710db631-c86c-49a2-b080-1813f5c3cfa8)
 
-## Aversion to PHP is a real thing among young developers
+## But aversion to PHP is a real thing among young developers
 
 <img src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/6919456b-9e01-4598-93b8-5e0bb0c528d3" width="300"/>
 <br/>
@@ -29,7 +29,7 @@
 
 <img width="974" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/f699fb11-6de5-4502-8ed2-99a2c76721f2">
 
-## People don’t think PHP is equipped for the modern world but are still using Wordpress
+## People don’t think PHP is equipped for the modern web but are still using Wordpress
 
 <img src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/6919456b-9e01-4598-93b8-5e0bb0c528d3" width="300"/>
 <br/>
@@ -44,7 +44,7 @@
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/b1f46d28-228c-4878-bb7f-08167d2c2b87)
 
-## It is better for static and less interactive sites
+## It is not made for interactive sites
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/1a02dc70-dac3-4737-932c-b0bb55a63941)
 
