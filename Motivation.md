@@ -79,6 +79,10 @@
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/a5a81b92-b02b-4f96-92fd-af6bee4e0bfd)
 
+## It's the go-to website framework for all the major companies
+
+![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/81ded5d4-adbb-4cde-80ff-152e8371bc73)
+
 ## Plus, we are amidst the Generative AI revolution
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/698f9084-b4e4-4dd4-869f-5fc2f77a970c)
