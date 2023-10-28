@@ -14,7 +14,7 @@
 
 <img width="1179" alt="image" src="https://github.com/webcrumbs-community/webcrumbs/assets/116091091/a2b97e4e-e8a7-49f2-9014-54f63f4bca12">
 
-## Wordpress is based on PHP
+## Wordpress is based on PHP, a language that exists since the early days of the web
 
 ![image](https://github.com/webcrumbs-community/webcrumbs/assets/116091091/710db631-c86c-49a2-b080-1813f5c3cfa8)
 
