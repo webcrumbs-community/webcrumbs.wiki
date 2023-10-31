@@ -1,4 +1,5 @@
-<a href="https://www.producthunt.com/posts/webcrumbs?utm_source=badge-featured&utm_medium=badge&utm_souce=badge-webcrumbs" target="_blank"><img src="https://s3.amazonaws.com/elpha-imgs/pictures/18610cf82a62c749b0231b3c1cf6d7562895d31e.?1594142546" alt="Webcrumbs - Wordpress&#0032;for&#0032;React | Product Hunt" style="width: 250px; height: 54px;" width="250" height="54" /></a>
+<img src="https://github.com/webcrumbs-community/webcrumbs/blob/main/src/img/logo.png"/>
+<br/>
 
 - [Home](https://github.com/webcrumbs-community/webcrumbs/wiki/Home)
 - [Architecture](https://github.com/webcrumbs-community/webcrumbs/wiki/Architecture)
