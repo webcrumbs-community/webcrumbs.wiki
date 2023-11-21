@@ -1,3 +1,5 @@
+> _Every little thing can be a plugin._
+
 * Plugin for Clark login
 * Plugin for OAuth login
 
@@ -49,3 +51,4 @@
 * Plugin for Automatic Summarization
 * Plugin for Text-to-Speech
 * Plugin for Podcast Integration
+* Plugin for Merchandise
