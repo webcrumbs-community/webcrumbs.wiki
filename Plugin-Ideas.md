@@ -52,3 +52,4 @@
 * Plugin for Text-to-Speech
 * Plugin for Podcast Integration
 * Plugin for Merchandise
+* Plugin for Mailing UTC Aware
