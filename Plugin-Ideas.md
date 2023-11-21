@@ -9,6 +9,11 @@
 * Plugin for Google Analytics
 * Plugin for Microsoft Clarity
 
+* Plugin for Podcast Integration
+* Plugin for Merchandise
+* Plugin for Mailing UTC Aware
+* Plugin for Mini websites
+
 * Plugin for Extracting Design Systems
 * Plugin for Real-Time Collaboration
 * Plugin for Voice Commands
@@ -50,6 +55,3 @@
 * Plugin for Role-based Dashboards
 * Plugin for Automatic Summarization
 * Plugin for Text-to-Speech
-* Plugin for Podcast Integration
-* Plugin for Merchandise
-* Plugin for Mailing UTC Aware
