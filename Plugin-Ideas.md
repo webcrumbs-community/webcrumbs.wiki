@@ -1,6 +1,4 @@
-> _Every little thing_
-
-> _can be a plugin._
+> _Every little thing can be a plugin._
 
 * Plugin for Clark login
 * Plugin for OAuth login
